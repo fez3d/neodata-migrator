@@ -1,0 +1,9 @@
+.DS_Store
+.env
+tmp/jobs
+salida/*
+!salida/.gitkeep
+extraccion/*.csv
+*.gem
+.bundle
+vendor/

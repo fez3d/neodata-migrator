@@ -1,0 +1,4 @@
+PartidaWBS,Partida,Codigo,Control,Renglon,Cantidad,CantidadTotal,IndirectoEspecial,PorcentajeIndirectoEspecial,CodigoAuxiliar,DescripcionAuxiliar,Costo0,precio0,,
+1,1,1P,1,10,10,10,0,0,,,51.5,51.5,,
+1,1,2P,2,20,5,5,0,0,,,515,500,,
+2.1,2A,3P,3,10,20,0,0,0,,,263,263,,

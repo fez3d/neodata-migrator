@@ -1,0 +1,8 @@
+Codigo,Descripcion completa,Descripcion,Unidad,Tipo,Familia,Agrupador,%,Tipo %,Proveedor,FichaTecnica,Referencia,CodigoSap,InsumoDescontinuado,Procedimiento,InsumoIntegrado,EsCostoHorario,Costo0,Fecha0,,,
+1Cem-01,Cemento gris,Cemento gris,PZA,1,,0,0,0,,,,,0,,0,0,200,46221.444865590274,,,
+2Peon,Peon de albañil,Peon de albañil,Unidad,2,,0,0,0,,,,,0,,0,0,500,46221.445152858796,,,
+1P,Trazo y nivelacion,Trazo y nivelacion,M2,4,,0,0,0,,,,,0,,0,0,51.5,46221.457691284719,,,
+3Herr,Herramienta y equipo,Revolvedora,Unidad,3,,0,1,2,,,,,0,,0,0,100,46221.463639583337,,,
+2P,Excavacion en te rreno tipo II,Excavacion en te rreno tipo II,M3,4,,0,0,0,,,,,0,,0,0,515,46221.461138541665,,,
+3P,Firme de concreto,Firme de concreto,Unidad,4,,0,0,0,,,,,0,,0,0,263,46221.463853819441,,,
+Rev,Revolvedora,Revolvedora,HR,3,,0,0,0,,,,,0,,0,0,120,46221.463717210645,,,

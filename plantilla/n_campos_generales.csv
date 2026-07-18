@@ -1,0 +1,95 @@
+,,
+DATOS GENERALES PARA IMPRESIÓN DE LOS REPORTES,,
+,,
+NOMBRE DE CELDA,DESCRIPCION,VALOR
+DATOS DE LA EMPRESA,,
+razonsocial,Nombre de la empresa.,"SU EMPRESA, S.A. DE C.V."
+domicilio,Domicilio de la empresa.,
+colonia,Colonia de la empresa,
+ciudad,Ciudad donde se localiza la empresa.,Ciudad de México
+estado,Entidad federativa o provincia donde se localiza la empresa,Ciudad de México
+rfc,RFC de la empresa.,XAXX010101000
+telefono,Telefono(s) de la empresa.,
+email,Correo electrónico de la empresa,
+cmic,Registro CMIC de la empresa.,CMIC
+infonavit,Registro INFONAVIT de la empresa.,INFONAVIT
+imss,Registro IMSS de la empresa.,IMSS
+responsable,Nombre del responsable de la empresa (para firmas).,ENCARGADO CORRESPONDIENTE
+cargo,Cargo del responsable (para firmas).,DIRECTOR GENERAL
+DATOS DEL CLIENTE,,
+nombrecliente,Nombre del cliente.,
+area,Area del cliente que convoca.,AREA
+departamento,Departamento del cliente que licita.,DEPARTAMENTO
+direccioncliente,Dirección del cliente.,
+coloniacliente,Colonia del cliente.,
+codigopostalcliente,Código postal del cliente.,
+ciudadcliente,Ciudad del cliente.,
+telefonocliente,Teléfono del cliente.,
+emailcliente,e-Mail del cliente.,
+contactocliente,Nombre del contacto con el cliente.,
+cargocontacto,Cargo del contacto del cliente.,
+telefonocontacto,Telefono del contacto del cliente.,
+mailcontacto,Correo electrónico del contacto del cliente.,
+DATOS DEL CONCURSO,,
+fechadeconcurso,Fecha del concurso.,46221
+numerodeconcurso,Número del concurso.,LICITACIÓN
+direcciondeconcurso,Ubicación del concurso (dirección).,CIUDAD DE MÉXICO
+DATOS DE LA OBRA,,
+codigodelaobra,Código de la obra.,Referencia
+nombredelaobra,Nombre de la obra.,Pruebas
+observacionesobra,observaciones de la obra,
+direcciondelaobra,Dirección de la obra.,
+coloniadelaobra,Colonia de la obra.,
+ciudaddelaobra,Ciudad donde se localiza la obra.,Ciudad de México
+estadodelaobra,Estado o provincia donde se localiza la obra.,Ciudad de México
+codigopostaldelaobra,Código postal de la obra.,
+telefonodelaobra,Teléfono de la obra.,
+emaildelaobra,e-Mail de la obra.,
+responsabledelaobra,Responsable de la obra.,ENCARGADO CORRESPONDIENTE
+cargoresponsabledelaobra,Cargo del responsable de la obra.,DIRECTOR GENERAL
+codigovendedor,Código del vendedor.,
+nombrevendedor,Nombre del vendedor.,
+cargovendedor,Cargo del vendedor.,
+telefonovendedor,Teléfono del vendedor.,
+mailvendedor,e-mail del vendedor.,
+fechainicio,Fecha de inicio de la obra (con 1 en programa de obra).,46221
+fechaterminacion,Fecha de terminación de la obra (con 1 en programa de obra).,46221
+totalpresupuestoprimeramoneda,Total del presupuesto primera moneda.,0
+totalpresupuestosegundamoneda,Total del presupuesto segunda moneda.,0
+porcentajeivapresupuesto,Porcentaje iva presupuesto.,0.16
+DATOS ENCABEZADO,,
+plazocalculado,Duración de la obra en dias naturales.,0
+plazoreal,Duración de la obra en dias habiles.,0
+decimalesredondeo,Decimales para redondeo de importes.,2
+decimalesredondeoconceptos,Decimales para redondeo de cantidades en conceptos,4
+decimalesredondeoexplosion,Decimales para redondeo de la cantidad de explosion de insumos.,8
+primeramoneda,Descripción de la moneda 1 en que se muestra el reporte.,
+segundamoneda,Descripción de la moneda 2 en que se muestra el reporte.,
+remateprimeramoneda,Remate de la moneda 1,
+rematesegundamoneda,Remate de la moneda 2,
+DATOS DE LA CONVOCATORIA,,
+numconvocatoria,Numero de la convocatoria del concurso.,CONVOCATORIA
+fechaconvocatoria,Fecha de la convocatoria.,46221
+tipodelicitacion,Tipo de licitacion,
+DATOS DE PROGRAMA DE OBRA,,
+Periodicidad,"1-Mensual,2-Quincenal,3-Semanal-4Diaria",
+Numero de programa,Nnumero de programa vigente,
+Programa Vigente,Determina si el programa es vigente,
+Tipo de captura,"1-Porcentajes,0-Cantidades",
+Numero de periodos,Numero de periodos de la obra,
+Descripcion Programa,Descripcion del Pregrama de Obra,
+FechaInicioPrograma,Fecha de inicio del programa,
+FechaFinalPrograma,Fecha de termino del programa,
+DATOS DE FASAR,,
+Salario Mínimo,Indica el salario minímo del D.F.,315.04000000000002
+Impuesto sobre nomina,Indica el porcentaje de impuesto sobre nomina,0
+Otros cargos,Indica el porcentaje de otros cargos,0
+Sar,Indica el porcentaje de SAR,2
+Invonavit,Indica el porcentaje de Infonavit,5
+Riesgo de trabajo,Indica el porcentaje de riesgo de trabajo,7.5887500000000001
+Patron + Trabajado,Indica si se considera el porcentaje patrón mas trabajador,1
+Datos Monedas,,
+Moneda1,Clave de la moneda 1,0,M.N.
+Descripcion Moneda1,Descripcion de la moneda 1,PESOS
+,,
+,,

@@ -1,0 +1,99 @@
+area	'N_Campos Generales'!$C$21
+cargo	'N_Campos Generales'!$C$18
+cargocontacto	'N_Campos Generales'!$C$30
+cargoresponsabledelaobra	'N_Campos Generales'!$C$49
+cargovendedor	'N_Campos Generales'!$C$52
+ciudad	'N_Campos Generales'!$C$9
+ciudadcliente	'N_Campos Generales'!$C$26
+ciudaddelaobra	'N_Campos Generales'!$C$43
+cmic	'N_Campos Generales'!$C$14
+codigodelaobra	'N_Campos Generales'!$C$38
+codigopostalcliente	'N_Campos Generales'!$C$25
+codigopostaldelaobra	'N_Campos Generales'!$C$45
+codigovendedor	'N_Campos Generales'!$C$50
+colonia	'N_Campos Generales'!$C$8
+coloniacliente	'N_Campos Generales'!$C$24
+coloniadelaobra	'N_Campos Generales'!$C$42
+CombustibleE_Porcentaje	PorcentajesCh!$B$6
+CombustibleR_Porcentaje	PorcentajesCh!$C$6
+contactocliente	'N_Campos Generales'!$C$29
+decimalesconceptos	'N_Campos Generales'!$C$64
+decimalesexplosion	'N_Campos Generales'!$C$65
+decimalesredondeo	'N_Campos Generales'!$C$63
+departamento	'N_Campos Generales'!$C$22
+DepreciacionE_Procentaje	PorcentajesCh!$B$2
+DepreciacionR_Porcentaje	PorcentajesCh!$C$2
+DescripcionPrograma	'N_Campos Generales'!$C$80
+direccioncliente	'N_Campos Generales'!$C$23
+direcciondeconcurso	'N_Campos Generales'!$C$36
+direcciondelaobra	'N_Campos Generales'!$C$41
+domicilio	'N_Campos Generales'!$C$7
+email	'N_Campos Generales'!$C$13
+emailcliente	'N_Campos Generales'!$C$28
+emaildelaobra	'N_Campos Generales'!$C$47
+estado	'N_Campos Generales'!$C$10
+estadodelaobra	'N_Campos Generales'!$C$44
+fechaconvocatoria	'N_Campos Generales'!$C$72
+fechadeconcurso	'N_Campos Generales'!$C$34
+fechainicio	'N_Campos Generales'!$C$55
+FechaInicioPrograma	'N_Campos Generales'!$C$81
+fechaterminacion	'N_Campos Generales'!$C$56
+FechaTerminoPrograma	'N_Campos Generales'!$C$82
+imss	'N_Campos Generales'!$C$16
+infonavit	'N_Campos Generales'!$C$15
+InfonavitP	'N_Campos Generales'!$C$88
+InicioMoneda	'N_Campos Generales'!$C$92
+InversionE_Porcentaje	PorcentajesCh!$B$3
+InversionR_Porcentaje	PorcentajesCh!$C$3
+LlantasE_Porcentaje	PorcentajesCh!$B$8
+LlantasR_Porcentaje	PorcentajesCh!$C$8
+LubricanteE_Porcentaje	PorcentajesCh!$B$7
+LubricanteR_Porcentaje	PorcentajesCh!$C$7
+mailcontacto	'N_Campos Generales'!$C$32
+mailvendedor	'N_Campos Generales'!$C$54
+MantenimientoE_Porcentaje	PorcentajesCh!$B$5
+MantenimientoR_Porcentaje	PorcentajesCh!$C$5
+nombrecliente	'N_Campos Generales'!$C$20
+nombredelaobra	'N_Campos Generales'!$C$39
+nombrevendedor	'N_Campos Generales'!$C$51
+NominaP	'N_Campos Generales'!$C$85
+numconvocatoria	'N_Campos Generales'!$C$71
+numerodeconcurso	'N_Campos Generales'!$C$35
+NumeroPeriodos	'N_Campos Generales'!$C$79
+NumeroPrograma	'N_Campos Generales'!$C$76
+observacionesdelaobra	'N_Campos Generales'!$C$40
+OperacionE_Porcentaje	PorcentajesCh!$B$10
+OperacionR_Porcentaje	PorcentajesCh!$C$10
+OtraFuentesE_Porcentaje	PorcentajesCh!$B$11
+OtraFuentesR_Porcentaje	PorcentajesCh!$C$11
+OtrosCargosP	'N_Campos Generales'!$C$86
+PatTrab	'N_Campos Generales'!$C$90
+Periodicidad	'N_Campos Generales'!$C$75
+PiezasE_Porcentaje	PorcentajesCh!$B$9
+PiezasR_Porcentaje	PorcentajesCh!$C$9
+plazocalculado	'N_Campos Generales'!$C$61
+plazoreal	'N_Campos Generales'!$C$62
+porcentajeivapresupuesto	'N_Campos Generales'!$C$59
+primeramoneda	'N_Campos Generales'!$C$66
+ProgramaVigente	'N_Campos Generales'!$C$77
+razonsocial	'N_Campos Generales'!$C$6
+remateprimeramoneda	'N_Campos Generales'!$C$68
+rematesegundamoneda	'N_Campos Generales'!$C$69
+responsable	'N_Campos Generales'!$C$17
+responsabledelaobra	'N_Campos Generales'!$C$48
+rfc	'N_Campos Generales'!$C$11
+RiesgoTrabajoP	'N_Campos Generales'!$C$89
+SalarioMinimo	'N_Campos Generales'!$C$84
+SarP	'N_Campos Generales'!$C$87
+segundamoneda	'N_Campos Generales'!$C$67
+SegurosE_Porcentaje	PorcentajesCh!$B$4
+SegurosR_Porcentaje	PorcentajesCh!$C$4
+telefono	'N_Campos Generales'!$C$12
+telefonocliente	'N_Campos Generales'!$C$27
+telefonocontacto	'N_Campos Generales'!$C$31
+telefonodelaobra	'N_Campos Generales'!$C$46
+telefonovendedor	'N_Campos Generales'!$C$53
+TipoCaptura	'N_Campos Generales'!$C$78
+tipodelicitacion	'N_Campos Generales'!$C$73
+totalpresupuestoprimeramoneda	'N_Campos Generales'!$C$57
+totalpresupuestosegundamoneda	'N_Campos Generales'!$C$58

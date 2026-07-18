@@ -1,0 +1,13 @@
+.git
+.DS_Store
+*.5WF
+*.5wf
+extraccion
+salida
+tmp
+docs
+Referencia_*.zip
+.cursor
+**/.DS_Store
+vendor
+.bundle

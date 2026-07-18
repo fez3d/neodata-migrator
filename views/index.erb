@@ -1,0 +1,54 @@
+<header class="hero">
+  <p class="brand">Sinco → Neodata</p>
+  <h1>Migrar presupuesto a Archivo de Intercambio</h1>
+  <p class="lede">Sube un <code>.5WF</code> de Sinco y descarga el zip que importa Neodata PU Win+.</p>
+</header>
+
+<% if @error %>
+  <p class="flash flash-error" role="alert"><%= @error %></p>
+<% end %>
+<% if @aviso %>
+  <p class="flash flash-ok"><%= @aviso %></p>
+<% end %>
+
+<section class="panel" aria-labelledby="upload-title">
+  <h2 id="upload-title">1. Archivo Sinco</h2>
+  <form action="/upload" method="post" enctype="multipart/form-data" class="upload-form">
+    <label class="file-drop">
+      <input type="file" name="archivo" accept=".5WF,.5wf" required>
+      <span>Elegir archivo <code>.5WF</code> (máx. 50&nbsp;MB)</span>
+    </label>
+    <button type="submit" class="btn btn-primary">Leer obras</button>
+  </form>
+</section>
+
+<% if @obras && @obras.any? %>
+<section class="panel" aria-labelledby="obras-title">
+  <h2 id="obras-title">2. Obras a migrar</h2>
+  <form action="/migrar" method="post" class="obras-form">
+    <ul class="obra-list">
+      <% @obras.each do |obra| %>
+        <li>
+          <label class="obra-item <%= "is-borrador" if obra[:borrador] %>">
+            <input type="checkbox" name="obras[]" value="<%= obra[:id] %>"
+              <%= "checked" unless obra[:borrador] %>>
+            <span class="obra-id"><%= obra[:id] %></span>
+            <span class="obra-nombre"><%= obra[:nombre] %></span>
+            <span class="obra-meta"><%= obra[:conceptos] %> conceptos<% if obra[:borrador] %> · borrador<% end %></span>
+          </label>
+        </li>
+      <% end %>
+    </ul>
+    <div class="actions">
+      <button type="submit" class="btn btn-primary">Migrar y descargar</button>
+    </div>
+  </form>
+  <form action="/limpiar" method="post" class="reset-form">
+    <button type="submit" class="btn btn-ghost">Empezar de nuevo</button>
+  </form>
+</section>
+<% end %>
+
+<footer class="foot">
+  Uso personal · sin base de datos · los archivos se borran tras la descarga
+</footer>

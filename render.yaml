@@ -1,0 +1,15 @@
+# Blueprint de Render — https://render.com
+# En el dashboard: New → Blueprint → selecciona este repo.
+services:
+  - type: web
+    name: sinco-neodata-migrator
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: RACK_ENV
+        value: production
+      - key: APP_PASSWORD
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
