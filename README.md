@@ -26,13 +26,12 @@ Los zips quedan en `salida/`.
 
 ```bash
 bundle install
-export APP_PASSWORD='tu-clave'                    # opcional; si vacío, no pide login
-export SESSION_SECRET="$(openssl rand -hex 64)"   # >= 64 bytes (requerido por Rack)
+export SESSION_SECRET="$(openssl rand -hex 64)"   # opcional en local; >= 64 bytes en producción
 bundle exec puma -p 4567
 # o: ruby app.rb
 ```
 
-Abre [http://localhost:4567](http://localhost:4567), sube el `.5WF`, elige obras y descarga el zip.
+Abre [http://localhost:4567](http://localhost:4567), sube el `.5WF`, elige obras y descarga el zip. **Sin contraseña:** cualquiera con la URL puede usarla.
 
 ## Deploy gratis en Render
 
@@ -43,9 +42,7 @@ Hace falta un servidor (no sirve Vercel/Pages): la app usa `mdbtools` + Ruby. El
 1. Sube este repo a GitHub (privado está bien).
 2. Entra a [render.com](https://render.com) → **New** → **Blueprint**.
 3. Conecta el repo. Detectará [`render.yaml`](render.yaml).
-4. Deploy. Render genera `APP_PASSWORD` y `SESSION_SECRET`.
-5. En **Environment**, copia el valor de `APP_PASSWORD` (lo usarás al abrir la web: usuario vacío, esa contraseña).
-6. Abre la URL `https://sinco-neodata-migrator.onrender.com` (o la que te asigne).
+4. Deploy. Abre la URL pública (cualquiera puede usarla, sin login).
 
 ### Opción B — Manual
 
@@ -53,16 +50,15 @@ Hace falta un servidor (no sirve Vercel/Pages): la app usa `mdbtools` + Ruby. El
 2. Runtime: **Docker**.
 3. Plan: **Free**.
 4. Variables de entorno:
-   - `APP_PASSWORD` = una clave que elijas
    - `SESSION_SECRET` = salida de `openssl rand -hex 64`
    - `RACK_ENV` = `production`
-5. Create Web Service.
+5. Create Web Service. **No** configures `APP_PASSWORD`.
 
 ### Notas del plan free
 
 - Se apaga solo; no cobra por estar dormido.
 - Límite de tamaño de upload: conviene archivos &lt; 50 MB (ya validado en la app).
-- Si la contraseña generada por Blueprint es ilegible, cámbiala en Environment y redespliega.
+- La app es pública: cualquiera con el enlace puede subir archivos.
 
 ## Flujo técnico
 

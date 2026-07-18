@@ -9,7 +9,5 @@ services:
     envVars:
       - key: RACK_ENV
         value: production
-      - key: APP_PASSWORD
-        generateValue: true
       - key: SESSION_SECRET
         generateValue: true

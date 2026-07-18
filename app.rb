@@ -26,14 +26,6 @@ SESSION_SECRET = ENV.fetch("SESSION_SECRET") { SecureRandom.hex(64) }
 enable :sessions
 set :sessions, expire_after: 3600, secret: SESSION_SECRET, same_site: :lax
 
-# Contraseña opcional (uso personal). Si APP_PASSWORD está vacío, no pide auth.
-if ENV["APP_PASSWORD"] && !ENV["APP_PASSWORD"].empty?
-  use Rack::Auth::Basic, "Migrador Sinco → Neodata" do |user, pass|
-    # Usuario libre; solo importa la contraseña.
-    Rack::Utils.secure_compare(pass.to_s, ENV["APP_PASSWORD"].to_s)
-  end
-end
-
 helpers do
   def job_dir(job_id)
     File.join(TMP_ROOT, job_id.to_s)
