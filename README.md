@@ -2,7 +2,9 @@
 
 Migrador de presupuestos **Sinco** (archivo `.5WF` / Access) a **Archivo de Intercambio Neodata** (PU Win+).
 
-Uso personal: CLI o web. **Sin base de datos.** Los archivos subidos se borran tras la descarga.
+**App en línea:** [https://sinco-neodata-migrator.onrender.com/](https://sinco-neodata-migrator.onrender.com/)
+
+Uso personal: CLI o web. **Sin base de datos.** Los archivos subidos se borran tras la descarga. El plan free de Render se duerme tras inactividad; la primera carga puede tardar ~30–60 s.
 
 ## Requisitos locales
 
@@ -13,7 +15,7 @@ Uso personal: CLI o web. **Sin base de datos.** Los archivos subidos se borran t
 ## CLI
 
 ```bash
-# Desde un .5WF
+# Desde un .5WF (elige obras por id, o omite para tomar las no-borrador)
 ruby migrar.rb --5wf "presupuesto.5WF" 66 67
 
 # Desde CSVs ya exportados en extraccion/
@@ -34,6 +36,8 @@ bundle exec puma -p 4567
 Abre [http://localhost:4567](http://localhost:4567), sube el `.5WF`, elige obras y descarga el zip. **Sin contraseña:** cualquiera con la URL puede usarla.
 
 ## Deploy gratis en Render
+
+Instancia actual: [sinco-neodata-migrator.onrender.com](https://sinco-neodata-migrator.onrender.com/).
 
 Hace falta un servidor (no sirve Vercel/Pages): la app usa `mdbtools` + Ruby. El plan **free** de Render se duerme tras inactividad (~15 min); la primera petición puede tardar ~30–60 s.
 

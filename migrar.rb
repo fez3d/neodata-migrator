@@ -4,7 +4,7 @@
 # CLI: migra presupuestos Sinco ya exportados (o un .5WF) a Archivo de Intercambio Neodata.
 #
 # Uso:
-#   ruby migrar.rb                  # usa extraccion/ y obras 66, 67
+#   ruby migrar.rb                  # usa extraccion/ y obras no-borrador
 #   ruby migrar.rb 66
 #   ruby migrar.rb --5wf "archivo.5WF" 66 67
 
@@ -38,14 +38,7 @@ end
 
 if obras.empty?
   disponibles = Migrador.listar_obras(dir_extraccion)
-  # Si no se indican obras, toma las no-borrador.
-  preferidas = %w[66 67]
-  ids = disponibles.map { |o| o[:id] }
-  obras = if preferidas.all? { |id| ids.include?(id) }
-            preferidas
-          else
-            disponibles.reject { |o| o[:borrador] }.map { |o| o[:id] }
-          end
+  obras = disponibles.reject { |o| o[:borrador] }.map { |o| o[:id] }
   abort "No hay obras para migrar" if obras.empty?
 end
 

@@ -1,9 +1,16 @@
 .DS_Store
 .env
-tmp/jobs
-salida/*
-!salida/.gitkeep
-extraccion/*.csv
-*.gem
+.ruby-lsp/
 .bundle
 vendor/
+*.gem
+
+# Datos de trabajo (se generan al migrar)
+tmp/
+*.5WF
+*.5wf
+Referencia_*.zip
+extraccion/*
+!extraccion/.gitkeep
+salida/*
+!salida/.gitkeep
