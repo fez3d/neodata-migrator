@@ -50,9 +50,9 @@ Hace falta un servidor (no sirve Vercel/Pages): la app usa `mdbtools` + Ruby. El
 2. Runtime: **Docker**.
 3. Plan: **Free**.
 4. Variables de entorno:
-   - `SESSION_SECRET` = salida de `openssl rand -hex 64`
+   - `SESSION_SECRET` = salida de `openssl rand -hex 64` (o déjalo al Blueprint; la app amplía secretos cortos)
    - `RACK_ENV` = `production`
-5. Create Web Service. **No** configures `APP_PASSWORD`.
+5. Create Web Service.
 
 ### Notas del plan free
 

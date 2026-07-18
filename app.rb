@@ -3,6 +3,7 @@
 require "sinatra"
 require "fileutils"
 require "securerandom"
+require "digest"
 require_relative "lib/migrador"
 
 begin
@@ -20,8 +21,13 @@ set :show_exceptions, development?
 
 TMP_ROOT = File.join(settings.root, "tmp", "jobs")
 MAX_UPLOAD_BYTES = 50 * 1024 * 1024
-# rack-session 2.x exige secreto >= 64 bytes.
-SESSION_SECRET = ENV.fetch("SESSION_SECRET") { SecureRandom.hex(64) }
+# rack-session 2.x exige secreto >= 64 bytes. Render a veces genera uno más corto
+# con generateValue; lo expandimos con SHA-512 (128 hex chars).
+SESSION_SECRET = begin
+  raw = ENV["SESSION_SECRET"].to_s
+  raw = SecureRandom.hex(64) if raw.empty?
+  raw.bytesize >= 64 ? raw : Digest::SHA512.hexdigest(raw)
+end
 
 enable :sessions
 set :sessions, expire_after: 3600, secret: SESSION_SECRET, same_site: :lax
