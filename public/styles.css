@@ -234,6 +234,79 @@ body {
   color: var(--muted);
 }
 
+.busy-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: rgba(20, 32, 28, 0.38);
+  backdrop-filter: blur(2px);
+}
+
+.busy-overlay[hidden] {
+  display: none;
+}
+
+.busy-card {
+  width: min(22rem, 100%);
+  padding: 1.5rem 1.35rem 1.35rem;
+  border-radius: 14px;
+  background: rgba(247, 250, 247, 0.96);
+  border: 1px solid rgba(15, 107, 76, 0.18);
+  box-shadow: 0 18px 40px rgba(20, 32, 28, 0.18);
+  text-align: center;
+}
+
+.busy-spinner {
+  width: 2.1rem;
+  height: 2.1rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  border: 2.5px solid rgba(15, 107, 76, 0.18);
+  border-top-color: var(--accent);
+  animation: busy-spin 0.75s linear infinite;
+}
+
+.busy-status {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--accent-deep);
+}
+
+.busy-detail {
+  margin: 0.55rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+body.is-busy {
+  overflow: hidden;
+}
+
+body.is-busy .btn,
+body.is-busy .file-drop,
+body.is-busy .obra-item {
+  pointer-events: none;
+}
+
+@keyframes busy-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .busy-spinner {
+    animation: none;
+    border-top-color: rgba(15, 107, 76, 0.18);
+    border-right-color: var(--accent);
+  }
+}
+
 @media (max-width: 560px) {
   .shell {
     padding-top: 2.25rem;

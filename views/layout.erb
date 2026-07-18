@@ -14,5 +14,14 @@
   <main class="shell">
     <%= yield %>
   </main>
+
+  <div id="busy-overlay" class="busy-overlay" hidden>
+    <div class="busy-card" role="status" aria-live="polite">
+      <div class="busy-spinner" aria-hidden="true"></div>
+      <p id="busy-status" class="busy-status">Trabajando…</p>
+      <p id="busy-detail" class="busy-detail" hidden></p>
+    </div>
+  </div>
+  <script src="/app.js" defer></script>
 </body>
 </html>

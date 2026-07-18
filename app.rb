@@ -150,6 +150,19 @@ post "/migrar" do
     session.delete(:job_id)
     session.delete(:obras)
 
+    # Cookie para que el cliente sepa que la descarga ya salió
+    # (el POST con attachment no recarga la página sola).
+    token = params[:download_token].to_s
+    token = SecureRandom.hex(8) if token.empty? || token.length > 80
+    response.set_cookie(
+      "neodata_download",
+      value: token,
+      path: "/",
+      max_age: 120,
+      same_site: :lax,
+      http_only: false
+    )
+
     content_type "application/zip"
     attachment nombre_dl
     content
