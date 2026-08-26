@@ -5,8 +5,8 @@
 #
 # Uso:
 #   ruby migrar.rb                  # usa extraccion/ y obras no-borrador
-#   ruby migrar.rb 66
-#   ruby migrar.rb --5wf "archivo.5WF" 66 67
+#   ruby migrar.rb 1
+#   ruby migrar.rb --5wf "archivo.5WF" 1 2
 
 require_relative "lib/migrador"
 

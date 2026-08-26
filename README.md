@@ -16,10 +16,10 @@ Uso personal: CLI o web. **Sin base de datos.** Los archivos subidos se borran t
 
 ```bash
 # Desde un .5WF (elige obras por id, o omite para tomar las no-borrador)
-ruby migrar.rb --5wf "presupuesto.5WF" 66 67
+ruby migrar.rb --5wf "presupuesto.5WF" 1 2
 
 # Desde CSVs ya exportados en extraccion/
-ruby migrar.rb 66
+ruby migrar.rb 1
 ```
 
 Los zips quedan en `salida/`.
